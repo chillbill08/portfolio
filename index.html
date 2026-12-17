@@ -4,232 +4,209 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bill Jay Malijan | AI Video Creator & Production Specialist</title>
-<meta name="description" content="Bill Jay Malijan - AI Video Creator. Cinematic AI-generated videos, product ads and promotional content for brands and creators.">
+<meta name="description" content="Bill Jay Malijan - AI Video Creator. Chill, cinematic AI-generated videos for brands and creators.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Quicksand:wght@400;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#05060b;--card:rgba(15,20,32,.7);--line:#1f2940;--text:#eaf0ff;--muted:#8d98b0;--a:#00e5ff;--b:#8b5cf6;--c:#ff2d95}
+:root{--bg:#171226;--bg2:#1f1833;--card:rgba(38,28,62,.72);--line:rgba(255,190,220,.18);--text:#f6eaff;--muted:#b9a8d6;--pink:#ff9ecd;--peach:#ffc79a;--teal:#7de0d0;--lav:#b79cff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-a{color:var(--a);text-decoration:none}
-#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
-body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.07;
-background:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px)}
-.grain{position:fixed;inset:-50%;z-index:49;pointer-events:none;opacity:.06;animation:gr .6s steps(4) infinite;
-background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
-@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(3%,3%)}}
-nav{position:fixed;top:0;left:0;right:0;z-index:40;backdrop-filter:blur(14px);background:rgba(5,6,11,.65);border-bottom:1px solid var(--line)}
-nav div{max-width:1150px;margin:auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-nav b{font-family:monospace;color:var(--a);letter-spacing:2px}
-nav b i{display:inline-block;width:9px;height:9px;background:#ff2d2d;border-radius:50%;margin-right:8px;animation:rec 1.2s infinite}
-@keyframes rec{50%{opacity:.15}}
-nav ul{display:flex;gap:22px;list-style:none;font-size:.88rem}
-nav ul a{color:var(--muted)}nav ul a:hover{color:var(--a)}
+body{font-family:Quicksand,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;
+background-image:radial-gradient(circle at 10% 10%,rgba(183,156,255,.15),transparent 40%),radial-gradient(circle at 90% 60%,rgba(255,158,205,.1),transparent 40%)}
+a{color:var(--pink);text-decoration:none}
+#rain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.55}
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;
+background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.8' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1000px,94vw);backdrop-filter:blur(14px);background:rgba(23,18,38,.7);border:1px solid var(--line);border-radius:999px;padding:10px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav b{font:500 .9rem "DM Mono",monospace;color:var(--peach)}
+nav ul{display:flex;gap:20px;list-style:none;font-size:.88rem;font-weight:600}
+nav ul a{color:var(--muted)}nav ul a:hover{color:var(--pink)}
 main,footer{position:relative;z-index:2}
-section{max-width:1150px;margin:auto;padding:90px 24px}
-h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:34px;font-weight:800}
-h2 small{display:block;font:600 .8rem monospace;color:var(--b);letter-spacing:3px;margin-bottom:6px}
+section{max-width:1120px;margin:auto;padding:90px 24px}
+h2{font:700 clamp(1.8rem,4vw,2.6rem) Fredoka,sans-serif;margin-bottom:34px}
+h2 small{display:block;font:500 .8rem "DM Mono",monospace;color:var(--teal);letter-spacing:2px;margin-bottom:4px;text-transform:lowercase}
 /* HERO */
-.hero{min-height:100vh;display:flex;align-items:center;gap:50px;flex-wrap:wrap-reverse;padding-top:120px;position:relative}
-.hero .txt{flex:1;min-width:300px}
-.badge{display:inline-flex;gap:10px;align-items:center;font:600 .8rem monospace;border:1px solid var(--a);color:var(--a);padding:6px 14px;border-radius:999px;margin-bottom:22px;background:rgba(0,229,255,.06)}
-.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:#2dff7a;box-shadow:0 0 10px #2dff7a}
-h1{font-size:clamp(3rem,9vw,6.5rem);line-height:.95;font-weight:900;letter-spacing:-2px;text-transform:uppercase}
-h1 .g{background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 5s linear infinite;position:relative;display:inline-block}
-@keyframes sh{to{background-position:300% 0}}
-.glitch{position:relative;display:inline-block}
-.glitch::before,.glitch::after{content:attr(data-t);position:absolute;inset:0;overflow:hidden}
-.glitch::before{color:var(--c);transform:translate(3px,0);clip-path:inset(0 0 60% 0);animation:gl 3s infinite steps(1)}
-.glitch::after{color:var(--a);transform:translate(-3px,0);clip-path:inset(60% 0 0 0);animation:gl 2.4s infinite steps(1) reverse}
-@keyframes gl{0%,90%,100%{opacity:0}92%{opacity:.9;clip-path:inset(10% 0 70% 0)}94%{opacity:.9;clip-path:inset(60% 0 10% 0)}96%{opacity:.9;clip-path:inset(30% 0 40% 0)}}
-.type{font:700 clamp(1.1rem,2.6vw,1.7rem) monospace;margin:22px 0 16px;color:var(--a);min-height:2.2em}
-.type::after{content:"▌";animation:rec .8s infinite;color:var(--c)}
-.hero p.sub{max-width:560px;color:var(--muted);font-size:1.08rem}
-.btns{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
-.btn{padding:14px 28px;border-radius:10px;font-weight:700;border:1px solid var(--a);transition:.25s}
-.btn.p{background:linear-gradient(90deg,var(--a),var(--b));color:#000;border:0}
-.btn:hover{transform:translateY(-3px);box-shadow:0 10px 34px rgba(0,229,255,.35)}
-.stats{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
-.stats div b{display:block;font-size:2rem;font-weight:900;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
-.stats div span{font:.75rem monospace;color:var(--muted);letter-spacing:1px}
-/* viewfinder */
-.vf{position:relative;width:min(340px,80vw);aspect-ratio:3/4;flex-shrink:0}
-.vf img{width:100%;height:100%;object-fit:cover;border-radius:6px;filter:contrast(1.08) saturate(1.15)}
-.vf .fr{position:absolute;inset:-14px;pointer-events:none}
-.vf .fr i{position:absolute;width:34px;height:34px;border:3px solid var(--a)}
-.vf .fr i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}
-.vf .fr i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}
-.vf .fr i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}
-.vf .fr i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
-.vf::before{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:0 0 70px rgba(139,92,246,.5),0 0 120px rgba(0,229,255,.25);z-index:-1}
-.vf .hud{position:absolute;left:10px;right:10px;top:10px;display:flex;justify-content:space-between;font:700 .7rem monospace;color:#fff;text-shadow:0 0 6px #000}
-.vf .hud em{font-style:normal;color:#ff3b3b;animation:rec 1.2s infinite}
-.vf .scan{position:absolute;left:0;right:0;height:3px;background:var(--a);box-shadow:0 0 18px var(--a);animation:sc 3.5s linear infinite;opacity:.7}
-@keyframes sc{from{top:0}to{top:100%}}
-/* pipeline */
-.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;counter-reset:s}
-.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;position:relative;transition:.3s;backdrop-filter:blur(8px)}
-.step:hover{transform:translateY(-6px);border-color:var(--a);box-shadow:0 14px 40px rgba(0,229,255,.15)}
-.step::before{counter-increment:s;content:"0" counter(s);font:900 2.4rem monospace;color:transparent;-webkit-text-stroke:1px var(--b);display:block}
-.step h4{margin:6px 0}
-.step p{color:var(--muted);font-size:.9rem}
-.prompt{margin-top:26px;background:#0a0d16;border:1px solid var(--line);border-radius:14px;padding:22px;font-family:monospace;font-size:.9rem;color:#9fb3d9}
-.prompt b{color:var(--c)}.prompt span{color:var(--a)}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;max-width:none;padding:0;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(media/room.jpg) center/cover;animation:kb 30s ease-in-out infinite alternate;z-index:0}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-1.5%,1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,18,38,.92) 10%,rgba(23,18,38,.45) 60%,rgba(23,18,38,.15)),linear-gradient(0deg,var(--bg),transparent 30%)}
+.hero .in{position:relative;z-index:3;max-width:1120px;margin:auto;padding:120px 24px 80px;width:100%}
+.chip-live{display:inline-flex;align-items:center;gap:10px;font:500 .8rem "DM Mono",monospace;padding:7px 16px;border-radius:999px;background:rgba(125,224,208,.12);border:1px solid rgba(125,224,208,.4);color:var(--teal);margin-bottom:22px}
+.chip-live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:pl 2s infinite}
+@keyframes pl{50%{opacity:.3}}
+h1{font:700 clamp(3rem,9vw,6.5rem) Fredoka,sans-serif;line-height:1;letter-spacing:-1px;text-shadow:0 6px 40px rgba(255,158,205,.35)}
+h1 span{background:linear-gradient(90deg,var(--pink),var(--peach),var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent}
+.type{font:500 clamp(1rem,2.4vw,1.4rem) "DM Mono",monospace;margin:20px 0 14px;color:var(--peach);min-height:2em}
+.type::after{content:"▌";color:var(--pink);animation:pl 1s infinite}
+.sub{max-width:520px;color:#dccdf2;font-size:1.1rem}
+.btns{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:13px 28px;border-radius:999px;font-weight:700;border:1.5px solid var(--pink);transition:.25s;font-family:Fredoka,sans-serif}
+.btn.p{background:linear-gradient(90deg,var(--pink),var(--peach));color:#2a1536;border:0}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,158,205,.35)}
+.stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.stats b{display:block;font:700 2rem Fredoka;color:var(--peach)}
+.stats span{font:.72rem "DM Mono",monospace;color:var(--muted);letter-spacing:1px}
+/* music player */
+.player{position:fixed;right:18px;bottom:18px;z-index:55;display:flex;align-items:center;gap:14px;padding:12px 18px 12px 12px;border-radius:20px;background:rgba(31,24,51,.88);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.disc{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,#2a1536 0 18%,var(--pink) 19% 26%,#1a1030 27%);border:2px solid #3b2a5c;animation:spin 4s linear infinite;animation-play-state:paused}
+.player.on .disc{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+.player button{width:40px;height:40px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--pink),var(--peach));font-size:1rem;cursor:pointer;color:#2a1536}
+.player .t{font:.72rem "DM Mono",monospace;line-height:1.3}
+.player .t b{display:block;color:var(--text);font-size:.8rem}
+.eq{display:flex;gap:3px;align-items:flex-end;height:18px}
+.eq i{width:3px;background:var(--teal);height:4px;border-radius:2px}
+.player.on .eq i{animation:eq 1s infinite ease-in-out}
+.eq i:nth-child(2){animation-delay:.2s!important}.eq i:nth-child(3){animation-delay:.4s!important}.eq i:nth-child(4){animation-delay:.1s!important}
+@keyframes eq{0%,100%{height:4px}50%{height:18px}}
 /* cards */
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;backdrop-filter:blur(8px)}
-.about p+p{margin-top:14px}.about p{color:#c3cde2}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;backdrop-filter:blur(8px)}
+.about p+p{margin-top:14px}.about p{color:#e0d3f3}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);font-size:.88rem;transition:.2s}
-.chip:hover{border-color:var(--a);color:var(--a);transform:translateY(-2px)}
-.chip.t{border-color:rgba(139,92,246,.6);background:rgba(139,92,246,.1)}
-h3{margin:28px 0 12px;font:700 .85rem monospace;color:var(--muted);text-transform:uppercase;letter-spacing:2px}
+.chipx{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);font-size:.88rem;font-weight:600;transition:.2s}
+.chipx:hover{border-color:var(--pink);color:var(--pink);transform:translateY(-2px) rotate(-1deg)}
+.chipx.t{border-color:rgba(125,224,208,.5);background:rgba(125,224,208,.08)}
+h3{margin:28px 0 12px;font:500 .8rem "DM Mono",monospace;color:var(--lav);letter-spacing:2px;text-transform:uppercase}
 h3:first-of-type{margin-top:0}
+/* videos */
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;justify-items:center}
+.vid{width:100%;max-width:330px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#000;transition:.4s;box-shadow:0 14px 50px rgba(0,0,0,.35)}
+.vid:nth-child(odd){transform:rotate(-1.2deg)}.vid:nth-child(even){transform:rotate(1.2deg)}
+.vid:hover{border-color:var(--pink);box-shadow:0 0 60px rgba(255,158,205,.3);transform:translateY(-8px) rotate(0)}
+.vid iframe{width:100%;aspect-ratio:9/16;border:0;display:block}
+.vid.tt iframe{aspect-ratio:9/17}
+.links{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.links a{padding:8px 18px;border:1.5px solid var(--pink);border-radius:999px;font-weight:700;font-size:.85rem}
+.links a:hover{background:var(--pink);color:#2a1536}
+/* concept clips */
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.clip{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#000;transition:.4s}
+.clip.wide{grid-column:1/-1;aspect-ratio:21/9}
+.clip:hover{border-color:var(--teal);box-shadow:0 0 60px rgba(125,224,208,.25)}
+.clip video{width:100%;height:100%;object-fit:cover;display:block}
+.clip .tg{position:absolute;right:14px;top:12px;font:.7rem "DM Mono",monospace;background:rgba(23,18,38,.7);padding:4px 10px;border-radius:999px;color:var(--teal)}
+.clip .lb{position:absolute;left:18px;bottom:14px;font:600 1rem Fredoka;text-shadow:0 2px 10px #000}
+.note{margin-top:14px;font:.75rem "DM Mono",monospace;color:var(--muted);text-align:center}
+/* workflow */
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;transition:.3s}
+.step:hover{transform:translateY(-6px);border-color:var(--peach)}
+.step::before{counter-increment:s;content:"0" counter(s);font:700 2.3rem Fredoka;color:var(--pink);opacity:.8;display:block}
+.step h4{font:600 1.1rem Fredoka;margin:4px 0}
+.step p{color:var(--muted);font-size:.92rem}
+.prompt{margin-top:24px;background:#120e20;border:1px solid var(--line);border-radius:18px;padding:22px;font:.88rem "DM Mono",monospace;color:#c7b8e6}
+.prompt b{color:var(--pink)}.prompt span{color:var(--teal)}
 /* projects */
 .reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
-.reel{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:.3s}
-.reel:hover{transform:translateY(-6px);border-color:var(--b);box-shadow:0 16px 50px rgba(139,92,246,.25)}
-.poster{height:190px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.poster.v1{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(media/city.jpg) center/cover}
-.poster.v2{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(media/eye.jpg) center/cover}
-
-@keyframes mv{to{background-position:40px 0}}
-.poster .play{width:70px;height:70px;border-radius:50%;background:rgba(0,0,0,.45);border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;position:relative;transition:.3s}
-.reel:hover .play{transform:scale(1.15);background:var(--c);border-color:var(--c)}
-.poster .ttl{position:absolute;left:16px;bottom:12px;font:900 1.3rem monospace;text-shadow:0 2px 10px #000}
-.poster .tc{position:absolute;right:14px;top:12px;font:.75rem monospace}
-.reel .in{padding:24px}
-.reel .meta{font:.8rem monospace;color:var(--a);margin:2px 0 14px}
+.reel{border-radius:26px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:.3s}
+.reel:hover{transform:translateY(-6px);border-color:var(--lav)}
+.poster{height:190px;position:relative;display:flex;align-items:center;justify-content:center}
+.poster.v1{background:linear-gradient(rgba(23,18,38,.3),rgba(23,18,38,.45)),url(media/town.jpg) center/cover}
+.poster.v2{background:linear-gradient(rgba(23,18,38,.3),rgba(23,18,38,.45)),url(media/creator.jpg) center/cover}
+.poster .play{width:64px;height:64px;border-radius:50%;background:rgba(23,18,38,.55);border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;transition:.3s}
+.reel:hover .play{transform:scale(1.15);background:var(--pink);border-color:var(--pink)}
+.poster .ttl{position:absolute;left:18px;bottom:12px;font:700 1.3rem Fredoka;text-shadow:0 2px 10px #000}
+.poster .tc{position:absolute;right:16px;top:12px;font:.72rem "DM Mono",monospace}
+.reel .inn{padding:24px}
+.reel h5{font:600 1.15rem Fredoka}
+.reel .meta{font:.78rem "DM Mono",monospace;color:var(--teal);margin:2px 0 14px}
 .reel ul{padding-left:18px;color:var(--muted);font-size:.93rem}
 .reel li{margin-bottom:5px}
-.links{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
-.links a{padding:8px 16px;border:1px solid var(--a);border-radius:8px;font-weight:600;font-size:.85rem}
-.links a:hover{background:var(--a);color:#000}
-/* edu + contact */
+/* contact */
 .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.contact .card b{display:block;font:.75rem monospace;color:var(--b);letter-spacing:2px;margin-bottom:6px}
-.cta{text-align:center;padding:60px 24px;border:1px solid var(--line);border-radius:22px;margin-bottom:30px;background:linear-gradient(135deg,rgba(139,92,246,.2),rgba(0,229,255,.12))}
-.cta h3{font:900 clamp(1.6rem,4vw,2.6rem) Inter,sans-serif;color:var(--text);text-transform:none;letter-spacing:0;margin:0 0 10px}
+.contact .card b{display:block;font:.72rem "DM Mono",monospace;color:var(--lav);letter-spacing:2px;margin-bottom:6px}
+.cta{text-align:center;padding:60px 24px;border:1px solid var(--line);border-radius:32px;margin-bottom:30px;background:linear-gradient(135deg,rgba(255,158,205,.16),rgba(125,224,208,.1))}
+.cta h3{font:700 clamp(1.6rem,4vw,2.5rem) Fredoka;color:var(--text);text-transform:none;letter-spacing:0;margin:0 0 8px}
 .cta p{color:var(--muted);margin-bottom:22px}
-footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line);font-size:.85rem}
+footer{text-align:center;padding:30px 30px 90px;color:var(--muted);border-top:1px solid var(--line);font-size:.85rem}
 .rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
-@media(max-width:700px){nav ul{display:none}.hero{padding-top:100px}}
-@media print{body{background:#fff;color:#000}nav,.btns,#fx,.grain,body::after{display:none}.rv{opacity:1;transform:none}.card,.step,.reel{background:#fff;border-color:#ccc}}
-
-/* SHOWREEL */
-.marq{overflow:hidden;border-block:1px solid var(--line);background:rgba(0,0,0,.4);position:relative;z-index:2;padding:14px 0}
-.marq div{display:flex;gap:50px;width:max-content;animation:mq 28s linear infinite;font:800 1.1rem monospace;color:var(--muted);letter-spacing:3px;white-space:nowrap}
-.marq span:nth-child(3n){color:var(--a)}.marq span:nth-child(3n+1){color:var(--c)}
-@keyframes mq{to{transform:translateX(-50%)}}
-.sr{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.scene{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;transition:.4s;transform-style:preserve-3d}
-.scene:hover{border-color:var(--c);box-shadow:0 0 60px rgba(255,45,149,.35)}
-.scene canvas{width:100%;height:100%;display:block}
-.scene .lb{position:absolute;left:14px;bottom:12px;font:800 .85rem monospace;letter-spacing:2px;text-shadow:0 0 8px #000}
-.scene .tg{position:absolute;right:12px;top:10px;font:.7rem monospace;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:5px;color:var(--a)}
-.scene.big{grid-column:1/-1;aspect-ratio:21/9}
-.note{margin-top:14px;font:.75rem monospace;color:var(--muted);text-align:center}
-#glow{position:fixed;width:500px;height:500px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(139,92,246,.22),transparent 65%);transform:translate(-50%,-50%);left:50%;top:50%}
-.bars::before,.bars::after{content:"";position:fixed;left:0;right:0;height:0;background:#000;z-index:100;animation:bar 1.6s .3s forwards}
-.bars::before{top:0}.bars::after{bottom:0}
-@keyframes bar{0%{height:50vh}100%{height:0}}
-.intro{position:fixed;inset:0;z-index:99;background:#000;display:flex;align-items:center;justify-content:center;font:900 clamp(1.2rem,4vw,2.4rem) monospace;color:var(--a);letter-spacing:6px;animation:out 2.1s forwards}
+.intro{position:fixed;inset:0;z-index:99;background:#120e20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:500 1rem "DM Mono",monospace;color:var(--peach);animation:out 2.2s forwards}
+.intro b{font:700 clamp(1.6rem,5vw,3rem) Fredoka;color:var(--text)}
 @keyframes out{0%,70%{opacity:1}100%{opacity:0;visibility:hidden}}
-
-.hbg{position:absolute;inset:0 -50vw;z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
-.hbg video{width:100%;height:100%;object-fit:cover;opacity:.38}
-.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#05060b 15%,transparent 70%)}
-.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.clip{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#000;transition:.4s}
-.clip:hover{border-color:var(--a);box-shadow:0 0 60px rgba(0,229,255,.35)}
-.clip video{width:100%;height:100%;object-fit:cover;display:block}
-.clip .tg{position:absolute;right:12px;top:10px;font:.7rem monospace;background:rgba(0,0,0,.6);padding:3px 8px;border-radius:5px;color:var(--c)}
-.clip .lb{position:absolute;left:14px;bottom:12px;font:800 .9rem monospace;letter-spacing:2px;text-shadow:0 0 8px #000}
-.clip.wide{grid-column:1/-1;aspect-ratio:21/9}
-
-.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;justify-items:center}
-.vid{width:100%;max-width:330px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000;transition:.4s;position:relative}
-.vid:hover{border-color:var(--c);box-shadow:0 0 60px rgba(255,45,149,.35);transform:translateY(-6px)}
-.vid iframe{width:100%;aspect-ratio:9/16;border:0;display:block}
-.vid .pl{position:absolute;left:0;right:0;top:0;padding:8px 12px;font:700 .72rem monospace;letter-spacing:2px;background:linear-gradient(#000c,transparent);z-index:2;pointer-events:none}
-.vid.tt iframe{aspect-ratio:9/17}
+@media(max-width:700px){nav ul{display:none}.player .t{display:none}.clip.wide{aspect-ratio:16/9}}
+@media print{body{background:#fff;color:#000}nav,.btns,#rain,.player,.intro{display:none}.rv{opacity:1;transform:none}}
 </style>
 </head>
-<body class="bars"><div class="intro">AI VIDEO CREATOR // LOADING...</div><div id="glow"></div>
-<canvas id="fx"></canvas><div class="grain"></div>
-<nav><div><b><i></i>BJM // REC</b>
-<ul><li><a href="#process">Workflow</a></li><li><a href="#videos">Videos</a></li><li><a href="#clips">Concepts</a></li><li><a href="#reel">Showreel</a></li><li><a href="#projects">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Hire Me</a></li></ul></div></nav>
+<body>
+<div class="intro"><b>chill bill tv</b><span>~ loading good vibes ~</span></div>
+<canvas id="rain"></canvas>
+<nav><b>☾ bill.jay // lofi</b>
+<ul><li><a href="#videos">Videos</a></li><li><a href="#clips">Scenes</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Work</a></li><li><a href="#contact">Hire Me</a></li></ul></nav>
 
-<div class="marq"><div><span>AI VIDEO</span><span>KLING AI</span><span>GOOGLE FLOW</span><span>ELEVENLABS</span><span>OPENART AI</span><span>CAPCUT</span><span>CINEMATIC</span><span>PROMPT ENGINEERING</span><span>AI VIDEO</span><span>KLING AI</span><span>GOOGLE FLOW</span><span>ELEVENLABS</span><span>OPENART AI</span><span>CAPCUT</span><span>CINEMATIC</span><span>PROMPT ENGINEERING</span></div></div>
+<div class="player" id="pl"><div class="disc"></div><div class="t"><b>lofi beats to edit to</b>tap to play ♪</div><div class="eq"><i></i><i></i><i></i><i></i></div><button id="pb" aria-label="Play music">▶</button></div>
+<audio id="au" src="media/lofi.mp3" loop preload="none"></audio>
+
 <main>
 <section class="hero">
-<div class="hbg"><video src="media/city.mp4" poster="media/city.jpg" autoplay muted loop playsinline></video></div>
-<div class="txt">
-<div class="badge">AVAILABLE FOR REMOTE WORK</div>
-<h1><span class="glitch" data-t="Bill Jay">Bill Jay</span><br><span class="g">Malijan</span></h1>
+<div class="bg"></div>
+<div class="in">
+<div class="chip-live">available for remote work</div>
+<h1>Bill Jay<br><span>Malijan</span></h1>
 <div class="type" id="type"></div>
-<p class="sub">I turn ideas into scroll-stopping AI videos: cinematic visuals, product ads, and viral-ready content for brands and creators.</p>
+<p class="sub">I make chill, cinematic AI videos that feel good to watch: stories, product ads and scroll-stopping content for brands and creators.</p>
 <div class="btns"><a class="btn p" href="#videos">▶ Watch My Videos</a><a class="btn" href="#contact">Let's Work Together</a></div>
 <div class="stats">
-<div><b data-n="10" data-s="+">0</b><span>AI VIDEOS PRODUCED</span></div>
-<div><b data-n="6" data-s="+">0</b><span>AI TOOLS MASTERED</span></div>
+<div><b data-n="10" data-s="+">0</b><span>AI VIDEOS MADE</span></div>
+<div><b data-n="6" data-s="+">0</b><span>AI TOOLS</span></div>
 <div><b data-n="3" data-s="">0</b><span>PLATFORMS</span></div>
 </div>
 </div>
-<div class="vf">
-<img src="DP.png" alt="Bill Jay Malijan">
-<div class="fr"><i></i><i></i><i></i><i></i></div>
-<div class="hud"><em>● REC</em><span>4K · 24FPS</span></div>
-<div class="scan"></div>
-</div>
-</section>
-
-<section id="process" class="rv">
-<h2><small>// HOW I CREATE</small>From Prompt to Final Cut</h2>
-<div class="pipe">
-<div class="step"><h4>Concept &amp; Script</h4><p>Story, hook and script built to grab attention in the first 3 seconds.</p></div>
-<div class="step"><h4>AI Prompting</h4><p>Detailed prompts and creative direction for Kling, Google Flow and OpenArt.</p></div>
-<div class="step"><h4>Generate &amp; Refine</h4><p>Cinematic scenes generated, iterated and polished shot by shot.</p></div>
-<div class="step"><h4>Voice &amp; Edit</h4><p>ElevenLabs voiceover, sound and CapCut post-production.</p></div>
-</div>
-<div class="prompt"><b>prompt&gt;</b> <span>"cinematic slow-motion shot of a lone creator on a neon-lit rooftop at night, city skyline, rain reflections, anamorphic lens flare, 4K"</span><br><b>status&gt;</b> rendering... <span>done ✓ → ready for social media</span></div>
 </section>
 
 <section id="videos" class="rv">
-<h2><small>// MY VIDEOS</small>Featured AI Videos</h2>
+<h2><small>// my videos</small>Featured AI Videos</h2>
 <div class="vids">
 <div class="vid tt"><iframe src="https://www.tiktok.com/embed/v2/7719853517015485702" loading="lazy" allowfullscreen allow="encrypted-media;fullscreen"></iframe></div>
 <div class="vid tt"><iframe src="https://www.tiktok.com/embed/v2/7719506108271873287" loading="lazy" allowfullscreen allow="encrypted-media;fullscreen"></iframe></div>
 <div class="vid"><iframe src="https://www.youtube.com/embed/7hHbPb_lKvg" loading="lazy" allowfullscreen allow="accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen"></iframe></div>
 </div>
-<div class="links" style="justify-content:center;margin-top:28px"><a href="https://www.tiktok.com/@chill.bill.08" target="_blank" rel="noopener">More on TikTok</a><a href="https://youtube.com/@chillbilltv-08" target="_blank" rel="noopener">More on YouTube</a></div>
+<div class="links" style="justify-content:center;margin-top:30px"><a href="https://www.tiktok.com/@chill.bill.08" target="_blank" rel="noopener">More on TikTok</a><a href="https://youtube.com/@chillbilltv-08" target="_blank" rel="noopener">More on YouTube</a></div>
 </section>
 
 <section id="clips" class="rv">
-<h2><small>// CONCEPT SCENES</small>AI-Generated Cinematic Concepts</h2>
+<h2><small>// concept scenes</small>AI-Generated Lofi Worlds</h2>
 <div class="clips">
-<div class="clip"><video src="media/city.mp4" poster="media/city.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">THE CREATOR // CINEMATIC INTRO</span></div>
-<div class="clip"><video src="media/eye.mp4" poster="media/eye.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">THE LENS // TECH TEASER</span></div>
+<div class="clip wide"><video src="media/room.mp4" poster="media/room.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">The Late-Night Edit</span></div>
+<div class="clip"><video src="media/creator.mp4" poster="media/creator.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">Golden Hour Creator</span></div>
+<div class="clip"><video src="media/town.mp4" poster="media/town.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">Sunset Harbor Town</span></div>
 </div>
+<p class="note">Concept scenes: AI-generated illustrations animated with camera motion. Not client projects.</p>
 </section>
 
-<section id="reel" class="rv">
-<h2><small>// SHOWREEL</small>Motion &amp; Visual Style</h2>
-<div class="sr">
-<div class="scene big"><canvas data-s="city"></canvas><span class="tg">SCENE 01 · NEON CITY</span><span class="lb">CINEMATIC WORLDS</span></div>
-<div class="scene"><canvas data-s="speed"></canvas><span class="tg">SCENE 02 · HYPERSPEED</span><span class="lb">PRODUCT ADS</span></div>
-<div class="scene"><canvas data-s="wave"></canvas><span class="tg">SCENE 03 · AI VOICE</span><span class="lb">VOICEOVER</span></div>
-<div class="scene"><canvas data-s="timeline"></canvas><span class="tg">SCENE 04 · EDIT</span><span class="lb">POST-PRODUCTION</span></div>
+<section id="process" class="rv">
+<h2><small>// how i create</small>From Prompt to Final Cut</h2>
+<div class="pipe">
+<div class="step"><h4>Concept &amp; Script</h4><p>Story, hook and script built to grab attention in the first 3 seconds.</p></div>
+<div class="step"><h4>AI Prompting</h4><p>Detailed prompts and creative direction for Kling, Google Flow and OpenArt.</p></div>
+<div class="step"><h4>Generate &amp; Refine</h4><p>Scenes generated, iterated and polished shot by shot.</p></div>
+<div class="step"><h4>Voice &amp; Edit</h4><p>ElevenLabs voiceover, sound and CapCut post-production.</p></div>
 </div>
-<p class="note">Motion concept demos: animated visual style samples, not client projects. Sample clips above are AI-generated concept scenes.</p>
+<div class="prompt"><b>prompt&gt;</b> <span>"cozy rainy night, glowing monitor, warm lamp, lofi anime style, soft cinematic lighting, slow camera drift"</span><br><b>status&gt;</b> rendering... <span>done ✓ ready for social media</span></div>
+</section>
+
+<section id="skills" class="rv">
+<h2><small>// toolkit</small>Skills &amp; AI Tools</h2>
+<div class="card">
+<h3>AI Video Generation &amp; Development</h3>
+<div class="chips"><span class="chipx t">Kling AI</span><span class="chipx t">Google Flow</span><span class="chipx t">OpenArt AI</span><span class="chipx t">Claude Code</span><span class="chipx t">ChatGPT</span><span class="chipx t">Google Antigravity</span></div>
+<h3>AI Voice</h3>
+<div class="chips"><span class="chipx t">ElevenLabs</span><span class="chipx t">Google AI Studio</span></div>
+<h3>Video &amp; Graphic Editing</h3>
+<div class="chips"><span class="chipx t">CapCut</span><span class="chipx t">Canva</span></div>
+<h3>Core Competencies</h3>
+<div class="chips">
+<span class="chipx">AI Video Generation</span><span class="chipx">AI-Assisted Video Production</span><span class="chipx">AI Prompt Engineering</span><span class="chipx">Creative Direction &amp; Visual Development</span><span class="chipx">Video Editing &amp; Post-Production</span><span class="chipx">Short-Form Video</span><span class="chipx">AI Voiceover Generation</span><span class="chipx">Scriptwriting &amp; Content Development</span><span class="chipx">Product Video Advertising</span><span class="chipx">Promotional Video Production</span><span class="chipx">Social Media Content</span><span class="chipx">Affiliate Marketing Content</span><span class="chipx">Multi-Platform Adaptation</span><span class="chipx">AI-Powered Creative Workflows</span>
+</div></div>
 </section>
 
 <section id="projects" class="rv">
-<h2><small>// SELECTED WORK</small>Featured Channels &amp; Projects</h2>
+<h2><small>// experience</small>Independent Projects</h2>
 <div class="reels">
 <div class="reel">
-<div class="poster v1"><span class="tc">00:00 / LIVE</span><div class="play">▶</div><span class="ttl">CHILL BILL TV</span></div>
-<div class="in">
-<h3 style="margin:0;color:var(--text);font-size:1.2rem;letter-spacing:0">AI Video Creator &amp; Video Producer</h3>
+<div class="poster v1"><span class="tc">LIVE</span><div class="play">▶</div><span class="ttl">CHILL BILL TV</span></div>
+<div class="inn">
+<h5>AI Video Creator &amp; Video Producer</h5>
 <div class="meta">Oct 2026 – Present</div>
 <ul>
 <li>Produced ~10 AI-generated video projects using generative AI tools.</li>
@@ -243,8 +220,8 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 </div></div>
 <div class="reel">
 <div class="poster v2"><span class="tc">PRODUCT ADS</span><div class="play">▶</div><span class="ttl">CHILL BILL GARAGE</span></div>
-<div class="in">
-<h3 style="margin:0;color:var(--text);font-size:1.2rem;letter-spacing:0">AI Affiliate Content Creator</h3>
+<div class="inn">
+<h5>AI Affiliate Content Creator</h5>
 <div class="meta">Oct 2026 – Present</div>
 <ul>
 <li>AI-assisted promo videos for motorcycle accessories and products.</li>
@@ -258,23 +235,8 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 </div>
 </section>
 
-<section id="skills" class="rv">
-<h2><small>// ARSENAL</small>Skills &amp; AI Tools</h2>
-<div class="card">
-<h3>AI Video Generation &amp; Development</h3>
-<div class="chips"><span class="chip t">Kling AI</span><span class="chip t">Google Flow</span><span class="chip t">OpenArt AI</span><span class="chip t">Claude Code</span><span class="chip t">ChatGPT</span><span class="chip t">Google Antigravity</span></div>
-<h3>AI Voice</h3>
-<div class="chips"><span class="chip t">ElevenLabs</span><span class="chip t">Google AI Studio</span></div>
-<h3>Video &amp; Graphic Editing</h3>
-<div class="chips"><span class="chip t">CapCut</span><span class="chip t">Canva</span></div>
-<h3>Core Competencies</h3>
-<div class="chips">
-<span class="chip">AI Video Generation</span><span class="chip">AI-Assisted Video Production</span><span class="chip">AI Prompt Engineering</span><span class="chip">Creative Direction &amp; Visual Development</span><span class="chip">Video Editing &amp; Post-Production</span><span class="chip">Short-Form Video</span><span class="chip">AI Voiceover Generation</span><span class="chip">Scriptwriting &amp; Content Development</span><span class="chip">Product Video Advertising</span><span class="chip">Promotional Video Production</span><span class="chip">Social Media Content</span><span class="chip">Affiliate Marketing Content</span><span class="chip">Multi-Platform Adaptation</span><span class="chip">AI-Powered Creative Workflows</span>
-</div></div>
-</section>
-
 <section id="about" class="rv">
-<h2><small>// THE CREATOR</small>About Me</h2>
+<h2><small>// the creator</small>About Me</h2>
 <div class="card about">
 <p>AI Video Creator and Production Specialist with hands-on experience in AI-powered video generation, creative development, video editing, and voiceover production. Proficient in using multiple generative AI platforms to develop visual concepts and produce engaging digital video content for social media and marketing purposes.</p>
 <p>Experienced in creating AI-generated videos, cinematic visuals, product showcases, and promotional content through independent content creation and affiliate marketing projects. Skilled in AI prompting, creative direction, video editing, and AI-assisted production workflows. Adaptable to remote work environments with a strong interest in helping businesses, brands, and content creators produce engaging digital content.</p>
@@ -286,8 +248,8 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 <section id="contact" class="rv">
 <div class="cta">
 <h3>Need a video that stops the scroll?</h3>
-<p>Let's create cinematic AI content for your brand.</p>
-<a class="btn p" href="mailto:billjaymalijan@gmail.com">✉ Hire Me Now</a>
+<p>Let's make something chill and cinematic for your brand.</p>
+<a class="btn p" href="mailto:billjaymalijan@gmail.com">✉ Hire Me</a>
 </div>
 <div class="contact">
 <div class="card"><b>EMAIL</b><a href="mailto:billjaymalijan@gmail.com">billjaymalijan@gmail.com</a></div>
@@ -296,53 +258,28 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 </div>
 </section>
 </main>
-<footer>© 2026 Bill Jay Malijan · AI Video Creator &amp; Production Specialist</footer>
+<footer>© 2026 Bill Jay Malijan · AI Video Creator &amp; Production Specialist · stay chill ☾</footer>
 
 <script>
-// typing roles
-const roles=["AI VIDEO CREATOR","PRODUCTION SPECIALIST","CINEMATIC VISUAL STORYTELLER","AI PROMPT ENGINEER"];
+const roles=["AI VIDEO CREATOR","PRODUCTION SPECIALIST","CHILL CINEMATIC STORYTELLER","AI PROMPT ENGINEER"];
 let r=0,c=0,d=false;const el=document.getElementById('type');
-(function t(){const w=roles[r];c+=d?-1:1;el.textContent=w.slice(0,c);
-let s=d?35:75;if(!d&&c===w.length){d=true;s=1400}else if(d&&c===0){d=false;r=(r+1)%roles.length;s=300}setTimeout(t,s)})();
-// reveal
-const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+(function t(){const w=roles[r];c+=d?-1:1;el.textContent=w.slice(0,c);let s=d?35:80;
+if(!d&&c===w.length){d=true;s=1400}else if(d&&c===0){d=false;r=(r+1)%roles.length;s=300}setTimeout(t,s)})();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(x=>io.observe(x));
-// counters
-document.querySelectorAll('[data-n]').forEach(b=>{const n=+b.dataset.n;let i=0;const k=setInterval(()=>{i++;b.textContent=i+b.dataset.s;if(i>=n)clearInterval(k)},120)});
-// particles
-const cv=document.getElementById('fx'),x=cv.getContext('2d');let W,H,P=[];
-function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(90,W/14|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}
+document.querySelectorAll('[data-n]').forEach(b=>{const n=+b.dataset.n;let i=0;const k=setInterval(()=>{i++;b.textContent=i+b.dataset.s;if(i>=n)clearInterval(k)},140)});
+// music
+const au=document.getElementById('au'),pl=document.getElementById('pl'),pb=document.getElementById('pb');
+au.volume=.5;
+function tg(){if(au.paused){au.play().then(()=>{pl.classList.add('on');pb.textContent='❚❚'}).catch(()=>{})}else{au.pause();pl.classList.remove('on');pb.textContent='▶'}}
+pb.onclick=tg;
+// rain
+const cv=document.getElementById('rain'),x=cv.getContext('2d');let W,H,D=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;D=Array.from({length:Math.min(140,W/9|0)},()=>({x:Math.random()*W,y:Math.random()*H,l:8+Math.random()*14,v:6+Math.random()*7}))}
 rs();addEventListener('resize',rs);
-(function f(){x.clearRect(0,0,W,H);
-P.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
-x.fillStyle='rgba(0,229,255,.7)';x.fillRect(p.x,p.y,2,2);
-for(let j=i+1;j<P.length;j++){const q=P[j],dx=p.x-q.x,dy=p.y-q.y,dd=dx*dx+dy*dy;
-if(dd<14000){x.strokeStyle='rgba(139,92,246,'+(1-dd/14000)*.35+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});
+(function f(){x.clearRect(0,0,W,H);x.strokeStyle='rgba(190,170,255,.35)';x.lineWidth=1;
+D.forEach(p=>{x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.l*.15,p.y+p.l);x.stroke();p.y+=p.v;p.x-=p.v*.15;if(p.y>H){p.y=-20;p.x=Math.random()*W+40}});
 requestAnimationFrame(f)})();
-
-// glow follow
-const gl=document.getElementById('glow');addEventListener('mousemove',e=>{gl.style.left=e.clientX+'px';gl.style.top=e.clientY+'px'});
-// tilt
-document.querySelectorAll('.scene,.reel,.step').forEach(c=>{c.addEventListener('mousemove',e=>{const b=c.getBoundingClientRect(),px=(e.clientX-b.left)/b.width-.5,py=(e.clientY-b.top)/b.height-.5;c.style.transform=`perspective(800px) rotateY(${px*8}deg) rotateX(${-py*8}deg) translateY(-4px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
-// scenes
-document.querySelectorAll('canvas[data-s]').forEach(cv=>{const k=cv.dataset.s,g=cv.getContext('2d');let w,h;
-const rz=()=>{w=cv.width=cv.clientWidth;h=cv.height=cv.clientHeight};rz();addEventListener('resize',rz);
-const st=Array.from({length:140},()=>({x:(Math.random()-.5)*2,y:(Math.random()-.5)*2,z:Math.random()}));
-let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
-function draw(t){requestAnimationFrame(draw);if(!vis)return;t/=1000;
-if(k==='city'){const sk=g.createLinearGradient(0,0,0,h);sk.addColorStop(0,'#0a0220');sk.addColorStop(.55,'#4a0e6b');sk.addColorStop(1,'#ff2d95');g.fillStyle=sk;g.fillRect(0,0,w,h);
-g.fillStyle='#ffd36b';g.beginPath();g.arc(w/2,h*.42,h*.2,0,7);g.fill();g.fillStyle='rgba(10,2,32,.85)';for(let i=0;i<7;i++)g.fillRect(0,h*.34+i*h*.045,w,h*.012*(i/3));
-for(let l=0;l<2;l++){const sp=l?30:60;for(let i=0;i<22;i++){const bw=w/14,x=((i*bw*1.15-t*sp)%(w+bw*3)+w+bw*3)%(w+bw*3)-bw,bh=h*(.2+((i*37)%10)/28)*(l?.7:1);g.fillStyle=l?'#12052b':'#07010f';g.fillRect(x,h*.78-bh,bw,bh+h);
-g.fillStyle=l?'#00e5ff':'#ff2d95';for(let r=0;r<bh/16;r++)for(let c=0;c<3;c++)if(((i+r*c+Math.floor(t*(c+1)))%5)>1)g.fillRect(x+8+c*bw/3.4,h*.78-bh+8+r*16,6,6)}}
-g.fillStyle='#07010f';g.fillRect(0,h*.78,w,h);g.strokeStyle='#00e5ff';for(let i=0;i<14;i++){const y=h*.78+Math.pow((i+(t*2%1))/14,2)*h*.22;g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke()}
-for(let i=-10;i<=10;i++){g.beginPath();g.moveTo(w/2+i*8,h*.78);g.lineTo(w/2+i*w/6,h);g.stroke()}}
-else if(k==='speed'){g.fillStyle='rgba(5,6,11,.35)';g.fillRect(0,0,w,h);st.forEach(s=>{const z0=s.z;s.z-=.012;if(s.z<=.02){s.x=(Math.random()-.5)*2;s.y=(Math.random()-.5)*2;s.z=1;return}
-const x1=w/2+s.x/s.z*w*.1,y1=h/2+s.y/s.z*h*.1,x0=w/2+s.x/z0*w*.1,y0=h/2+s.y/z0*h*.1;g.strokeStyle=`hsl(${190+s.x*80},100%,${60+(1-s.z)*30}%)`;g.lineWidth=1+(1-s.z)*2;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke()})}
-else if(k==='wave'){g.fillStyle='#07040f';g.fillRect(0,0,w,h);const n=60;for(let i=0;i<n;i++){const a=Math.abs(Math.sin(t*3+i*.35)*Math.sin(t*1.3+i*.12))*h*.38+4,x=i*w/n+w/n/2;g.fillStyle=`hsl(${280+i*1.5},100%,60%)`;g.fillRect(x-3,h/2-a,6,a*2)}
-g.fillStyle='#8d98b0';g.font='12px monospace';g.fillText('"Welcome to Chill Bill TV..."',14,24)}
-else{g.fillStyle='#090c16';g.fillRect(0,0,w,h);const tr=[['#8b5cf6',0],['#00e5ff',.2],['#ff2d95',.4]];tr.forEach((r,i)=>{const y=h*.22+i*h*.22;g.fillStyle='#10162a';g.fillRect(10,y,w-20,h*.16);for(let j=0;j<4;j++){g.fillStyle=r[0];g.globalAlpha=.75;g.fillRect(14+j*w*.24+i*20,y+3,w*.2,h*.16-6);g.globalAlpha=1}});
-const px=((t*.18)%1)*(w-20)+10;g.fillStyle='#fff';g.fillRect(px,10,2,h-20);g.beginPath();g.moveTo(px-6,10);g.lineTo(px+8,10);g.lineTo(px+1,20);g.fill();g.font='12px monospace';g.fillText('00:0'+Math.floor(t%10)+':'+String(Math.floor(t*24)%24).padStart(2,'0'),12,h-8)}}
-requestAnimationFrame(draw)});
 </script>
 </body>
 </html>
