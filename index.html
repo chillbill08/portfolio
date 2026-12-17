@@ -89,7 +89,7 @@ h3:first-of-type{margin-top:0}
 .reel:hover{transform:translateY(-6px);border-color:var(--b);box-shadow:0 16px 50px rgba(139,92,246,.25)}
 .poster{height:190px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .poster.v1{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(media/city.jpg) center/cover}
-.poster.v2{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(media/moto.jpg) center/cover}
+.poster.v2{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(media/eye.jpg) center/cover}
 
 @keyframes mv{to{background-position:40px 0}}
 .poster .play{width:70px;height:70px;border-radius:50%;background:rgba(0,0,0,.45);border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;position:relative;transition:.3s}
@@ -145,23 +145,30 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 .clip .tg{position:absolute;right:12px;top:10px;font:.7rem monospace;background:rgba(0,0,0,.6);padding:3px 8px;border-radius:5px;color:var(--c)}
 .clip .lb{position:absolute;left:14px;bottom:12px;font:800 .9rem monospace;letter-spacing:2px;text-shadow:0 0 8px #000}
 .clip.wide{grid-column:1/-1;aspect-ratio:21/9}
+
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;justify-items:center}
+.vid{width:100%;max-width:330px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000;transition:.4s;position:relative}
+.vid:hover{border-color:var(--c);box-shadow:0 0 60px rgba(255,45,149,.35);transform:translateY(-6px)}
+.vid iframe{width:100%;aspect-ratio:9/16;border:0;display:block}
+.vid .pl{position:absolute;left:0;right:0;top:0;padding:8px 12px;font:700 .72rem monospace;letter-spacing:2px;background:linear-gradient(#000c,transparent);z-index:2;pointer-events:none}
+.vid.tt iframe{aspect-ratio:9/17}
 </style>
 </head>
 <body class="bars"><div class="intro">AI VIDEO CREATOR // LOADING...</div><div id="glow"></div>
 <canvas id="fx"></canvas><div class="grain"></div>
 <nav><div><b><i></i>BJM // REC</b>
-<ul><li><a href="#process">Workflow</a></li><li><a href="#clips">Clips</a></li><li><a href="#reel">Showreel</a></li><li><a href="#projects">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Hire Me</a></li></ul></div></nav>
+<ul><li><a href="#process">Workflow</a></li><li><a href="#videos">Videos</a></li><li><a href="#clips">Concepts</a></li><li><a href="#reel">Showreel</a></li><li><a href="#projects">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Hire Me</a></li></ul></div></nav>
 
 <div class="marq"><div><span>AI VIDEO</span><span>KLING AI</span><span>GOOGLE FLOW</span><span>ELEVENLABS</span><span>OPENART AI</span><span>CAPCUT</span><span>CINEMATIC</span><span>PROMPT ENGINEERING</span><span>AI VIDEO</span><span>KLING AI</span><span>GOOGLE FLOW</span><span>ELEVENLABS</span><span>OPENART AI</span><span>CAPCUT</span><span>CINEMATIC</span><span>PROMPT ENGINEERING</span></div></div>
 <main>
 <section class="hero">
-<div class="hbg"><video src="media/moto.mp4" poster="media/moto.jpg" autoplay muted loop playsinline></video></div>
+<div class="hbg"><video src="media/city.mp4" poster="media/city.jpg" autoplay muted loop playsinline></video></div>
 <div class="txt">
 <div class="badge">AVAILABLE FOR REMOTE WORK</div>
 <h1><span class="glitch" data-t="Bill Jay">Bill Jay</span><br><span class="g">Malijan</span></h1>
 <div class="type" id="type"></div>
 <p class="sub">I turn ideas into scroll-stopping AI videos: cinematic visuals, product ads, and viral-ready content for brands and creators.</p>
-<div class="btns"><a class="btn p" href="#projects">▶ Watch My Work</a><a class="btn" href="#contact">Let's Work Together</a></div>
+<div class="btns"><a class="btn p" href="#videos">▶ Watch My Videos</a><a class="btn" href="#contact">Let's Work Together</a></div>
 <div class="stats">
 <div><b data-n="10" data-s="+">0</b><span>AI VIDEOS PRODUCED</span></div>
 <div><b data-n="6" data-s="+">0</b><span>AI TOOLS MASTERED</span></div>
@@ -187,10 +194,19 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 <div class="prompt"><b>prompt&gt;</b> <span>"cinematic slow-motion shot of a motorcycle on a neon-lit street at night, rain reflections, anamorphic lens flare, 4K"</span><br><b>status&gt;</b> rendering... <span>done ✓ → ready for social media</span></div>
 </section>
 
+<section id="videos" class="rv">
+<h2><small>// MY VIDEOS</small>Featured AI Videos</h2>
+<div class="vids">
+<div class="vid tt"><iframe src="https://www.tiktok.com/embed/v2/7719853517015485702" loading="lazy" allowfullscreen allow="encrypted-media;fullscreen"></iframe></div>
+<div class="vid tt"><iframe src="https://www.tiktok.com/embed/v2/7719506108271873287" loading="lazy" allowfullscreen allow="encrypted-media;fullscreen"></iframe></div>
+<div class="vid"><iframe src="https://www.youtube.com/embed/7hHbPb_lKvg" loading="lazy" allowfullscreen allow="accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen"></iframe></div>
+</div>
+<div class="links" style="justify-content:center;margin-top:28px"><a href="https://www.tiktok.com/@chill.bill.08" target="_blank" rel="noopener">More on TikTok</a><a href="https://youtube.com/@chillbilltv-08" target="_blank" rel="noopener">More on YouTube</a></div>
+</section>
+
 <section id="clips" class="rv">
-<h2><small>// AI SAMPLE CLIPS</small>Generated Cinematic Scenes</h2>
+<h2><small>// CONCEPT SCENES</small>AI-Generated Cinematic Concepts</h2>
 <div class="clips">
-<div class="clip wide"><video src="media/moto.mp4" poster="media/moto.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">NEON RIDE // PRODUCT AD CONCEPT</span></div>
 <div class="clip"><video src="media/city.mp4" poster="media/city.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">THE CREATOR // CINEMATIC INTRO</span></div>
 <div class="clip"><video src="media/eye.mp4" poster="media/eye.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">THE LENS // TECH TEASER</span></div>
 </div>
