@@ -30,7 +30,13 @@ h2 small{display:block;font:500 .8rem "DM Mono",monospace;color:var(--teal);lett
 .hero .bg{position:absolute;inset:0;background:url(media/room.jpg) center/cover;animation:kb 30s ease-in-out infinite alternate;z-index:0}
 @keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-1.5%,1%)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,19,23,.92) 10%,rgba(13,19,23,.45) 60%,rgba(13,19,23,.15)),linear-gradient(0deg,var(--bg),transparent 30%)}
-.hero .in{position:relative;z-index:3;max-width:1120px;margin:auto;padding:120px 24px 80px;width:100%}
+.hero .in{position:relative;z-index:3;max-width:1120px;margin:auto;padding:120px 24px 80px;width:100%;display:flex;align-items:center;gap:50px;flex-wrap:wrap-reverse}
+.hero .in .txt{flex:1;min-width:300px}
+.dpw{position:relative;width:min(320px,75vw);aspect-ratio:3/4;flex-shrink:0;margin:0 auto}
+.dpw img{width:100%;height:100%;object-fit:cover;border-radius:12px;border:2px solid var(--pink);box-shadow:0 0 60px rgba(240,164,68,.3),0 20px 60px rgba(0,0,0,.6);filter:contrast(1.05)}
+.dpw::before,.dpw::after{content:"";position:absolute;width:40px;height:40px;border:3px solid var(--teal)}
+.dpw::before{top:-14px;left:-14px;border-right:0;border-bottom:0}
+.dpw::after{bottom:-14px;right:-14px;border-left:0;border-top:0}
 .chip-live{display:inline-flex;align-items:center;gap:10px;font:500 .8rem "DM Mono",monospace;padding:7px 16px;border-radius:8px;background:rgba(79,179,176,.12);border:1px solid rgba(79,179,176,.4);color:var(--teal);margin-bottom:22px}
 .chip-live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:pl 2s infinite}
 @keyframes pl{50%{opacity:.3}}
@@ -141,6 +147,7 @@ footer{text-align:center;padding:30px 30px 90px;color:var(--muted);border-top:1p
 <section class="hero">
 <div class="bg"></div>
 <div class="in">
+<div class="txt">
 <div class="chip-live">available for remote work</div>
 <h1>Bill Jay<br><span>Malijan</span></h1>
 <div class="type" id="type"></div>
@@ -150,6 +157,8 @@ footer{text-align:center;padding:30px 30px 90px;color:var(--muted);border-top:1p
 <div><b data-n="6" data-s="+">0</b><span>AI TOOLS</span></div>
 <div><b data-n="3" data-s="">0</b><span>PLATFORMS</span></div>
 </div>
+</div>
+<div class="dpw"><img src="DP.png" alt="Bill Jay Malijan"></div>
 </div>
 </section>
 
