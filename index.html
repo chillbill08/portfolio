@@ -88,9 +88,9 @@ h3:first-of-type{margin-top:0}
 .reel{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:.3s}
 .reel:hover{transform:translateY(-6px);border-color:var(--b);box-shadow:0 16px 50px rgba(139,92,246,.25)}
 .poster{height:190px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.poster.v1{background:linear-gradient(135deg,#1b0b3a,#00a6c7 70%,#ff2d95)}
-.poster.v2{background:linear-gradient(135deg,#1a0a0a,#ff6a00 60%,#ffcf33)}
-.poster::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.25) 0 2px,transparent 2px 40px);animation:mv 6s linear infinite}
+.poster.v1{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(media/city.jpg) center/cover}
+.poster.v2{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(media/moto.jpg) center/cover}
+
 @keyframes mv{to{background-position:40px 0}}
 .poster .play{width:70px;height:70px;border-radius:50%;background:rgba(0,0,0,.45);border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;position:relative;transition:.3s}
 .reel:hover .play{transform:scale(1.15);background:var(--c);border-color:var(--c)}
@@ -134,16 +134,28 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 @keyframes bar{0%{height:50vh}100%{height:0}}
 .intro{position:fixed;inset:0;z-index:99;background:#000;display:flex;align-items:center;justify-content:center;font:900 clamp(1.2rem,4vw,2.4rem) monospace;color:var(--a);letter-spacing:6px;animation:out 2.1s forwards}
 @keyframes out{0%,70%{opacity:1}100%{opacity:0;visibility:hidden}}
+
+.hbg{position:absolute;inset:0 -50vw;z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.hbg video{width:100%;height:100%;object-fit:cover;opacity:.38}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#05060b 15%,transparent 70%)}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.clip{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#000;transition:.4s}
+.clip:hover{border-color:var(--a);box-shadow:0 0 60px rgba(0,229,255,.35)}
+.clip video{width:100%;height:100%;object-fit:cover;display:block}
+.clip .tg{position:absolute;right:12px;top:10px;font:.7rem monospace;background:rgba(0,0,0,.6);padding:3px 8px;border-radius:5px;color:var(--c)}
+.clip .lb{position:absolute;left:14px;bottom:12px;font:800 .9rem monospace;letter-spacing:2px;text-shadow:0 0 8px #000}
+.clip.wide{grid-column:1/-1;aspect-ratio:21/9}
 </style>
 </head>
 <body class="bars"><div class="intro">AI VIDEO CREATOR // LOADING...</div><div id="glow"></div>
 <canvas id="fx"></canvas><div class="grain"></div>
 <nav><div><b><i></i>BJM // REC</b>
-<ul><li><a href="#process">Workflow</a></li><li><a href="#reel">Showreel</a></li><li><a href="#projects">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Hire Me</a></li></ul></div></nav>
+<ul><li><a href="#process">Workflow</a></li><li><a href="#clips">Clips</a></li><li><a href="#reel">Showreel</a></li><li><a href="#projects">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Hire Me</a></li></ul></div></nav>
 
 <div class="marq"><div><span>AI VIDEO</span><span>KLING AI</span><span>GOOGLE FLOW</span><span>ELEVENLABS</span><span>OPENART AI</span><span>CAPCUT</span><span>CINEMATIC</span><span>PROMPT ENGINEERING</span><span>AI VIDEO</span><span>KLING AI</span><span>GOOGLE FLOW</span><span>ELEVENLABS</span><span>OPENART AI</span><span>CAPCUT</span><span>CINEMATIC</span><span>PROMPT ENGINEERING</span></div></div>
 <main>
 <section class="hero">
+<div class="hbg"><video src="media/moto.mp4" poster="media/moto.jpg" autoplay muted loop playsinline></video></div>
 <div class="txt">
 <div class="badge">AVAILABLE FOR REMOTE WORK</div>
 <h1><span class="glitch" data-t="Bill Jay">Bill Jay</span><br><span class="g">Malijan</span></h1>
@@ -175,6 +187,15 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 <div class="prompt"><b>prompt&gt;</b> <span>"cinematic slow-motion shot of a motorcycle on a neon-lit street at night, rain reflections, anamorphic lens flare, 4K"</span><br><b>status&gt;</b> rendering... <span>done ✓ → ready for social media</span></div>
 </section>
 
+<section id="clips" class="rv">
+<h2><small>// AI SAMPLE CLIPS</small>Generated Cinematic Scenes</h2>
+<div class="clips">
+<div class="clip wide"><video src="media/moto.mp4" poster="media/moto.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">NEON RIDE // PRODUCT AD CONCEPT</span></div>
+<div class="clip"><video src="media/city.mp4" poster="media/city.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">THE CREATOR // CINEMATIC INTRO</span></div>
+<div class="clip"><video src="media/eye.mp4" poster="media/eye.jpg" autoplay muted loop playsinline></video><span class="tg">AI GENERATED</span><span class="lb">THE LENS // TECH TEASER</span></div>
+</div>
+</section>
+
 <section id="reel" class="rv">
 <h2><small>// SHOWREEL</small>Motion &amp; Visual Style</h2>
 <div class="sr">
@@ -183,7 +204,7 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid va
 <div class="scene"><canvas data-s="wave"></canvas><span class="tg">SCENE 03 · AI VOICE</span><span class="lb">VOICEOVER</span></div>
 <div class="scene"><canvas data-s="timeline"></canvas><span class="tg">SCENE 04 · EDIT</span><span class="lb">POST-PRODUCTION</span></div>
 </div>
-<p class="note">Motion concept demos: animated visual style samples, not client projects.</p>
+<p class="note">Motion concept demos: animated visual style samples, not client projects. Sample clips above are AI-generated concept scenes.</p>
 </section>
 
 <section id="projects" class="rv">
